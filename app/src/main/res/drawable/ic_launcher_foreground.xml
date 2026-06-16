@@ -1,0 +1,86 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M23,38l2,5l5,2l-5,2l-2,5l-2,-5l-5,-2l5,-2z" />
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M85,28l2,5l5,2l-5,2l-2,5l-2,-5l-5,-2l5,-2z" />
+
+    <!-- Money Stack (Rear Bills) -->
+    <path android:fillColor="#2E7D32" android:pathData="M42,22h30v55h-30z" android:rotation="-10" android:translateX="-5" />
+    <path android:fillColor="#388E3C" android:pathData="M42,22h30v55h-30z" android:rotation="-5" android:translateX="-2" />
+
+    <!-- Front Bill -->
+    <path
+        android:pathData="M45,20h32v58h-32z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="77"
+                android:endY="78"
+                android:startX="45"
+                android:startY="20"
+                android:type="linear">
+                <item android:color="#A5D6A7" android:offset="0" />
+                <item android:color="#4CAF50" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M48,23h26v52h-26z"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Center Blue Circle on Bill -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M61,45m-10,0a10,10 0,1 0,20 0a10,10 0,1 0,-20 0" />
+
+    <!-- Mini bill inside circle -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M55,42h12v6h-12z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61,43.5v3h-0.5v-3zM59.5,44.5h3v1h-3z" />
+
+    <!-- Coins inside circle -->
+    <path android:fillColor="#FFD600" android:pathData="M53,42m-2.5,0a2.5,2.5 0,1 0,5 0a2.5,2.5 0,1 0,-5 0" />
+    <path android:fillColor="#FFD600" android:pathData="M65,49m-2.5,0a2.5,2.5 0,1 0,5 0a2.5,2.5 0,1 0,-5 0" />
+
+    <!-- Hand holding the money -->
+    <path
+        android:pathData="M15,95 L40,70 C40,70 30,55 45,55 L65,55 C72,55 78,61 78,68 L78,85 C78,92 72,98 65,98 L30,98 C25,98 15,95 15,95 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="78"
+                android:endY="98"
+                android:startX="15"
+                android:startY="55"
+                android:type="linear">
+                <item android:color="#FFDBAC" android:offset="0" />
+                <item android:color="#F1C27D" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Fingers Detail -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M65,65h13M65,75h13M65,85h13"
+        android:strokeWidth="0.5"
+        android:strokeColor="#8D6E63" />
+
+    <!-- Thumb -->
+    <path
+        android:fillColor="#FFDBAC"
+        android:pathData="M40,65 C40,55 55,55 55,65 L55,75 C55,80 40,80 40,75 Z" />
+
+</vector>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/green_main"
+    tools:context=".activity.ChiTieuActivity">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/tbChiTieu"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:background="@color/green_main"
+        android:elevation="6dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        app:menu="@menu/menu_danhmuc"
+        app:navigationIcon="@drawable/ic_arrow_back_modern"
+        app:navigationIconTint="@color/black"
+        app:titleCentered="true">
+
+        <TextView
+            android:id="@+id/txtTBTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Ví Tiền"
+            android:textColor="@color/black"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColorHighlight="#00FF00"
+            android:letterSpacing="0.05" />
+
+    </com.google.android.material.appbar.MaterialToolbar>
+
+    <RelativeLayout
+        android:id="@+id/llChiTieu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tbChiTieu"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/background_radius"
+        android:elevation="4dp"
+        android:paddingTop="8dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvChiTieu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="12dp"
+            android:clipToPadding="false"
+            tools:listitem="@layout/item_chitieu" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

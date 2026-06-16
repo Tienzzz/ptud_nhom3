@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F8E9"
+    tools:context=".activity.ContainerActivity">
+
+    <!-- Top Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/tbSetting"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="@color/green_main"
+        android:elevation="6dp"
+        app:title="Quản lý chi tiêu"
+        app:titleCentered="true"
+        app:titleTextAppearance="@style/ToolbarTitleAppearance" />
+
+    <!-- Main Content -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/vpContaner"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tbSetting"
+        android:layout_above="@id/bnvContainer"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/background_radius"
+        android:clipToPadding="false"
+        android:elevation="2dp"
+        android:padding="4dp" />
+
+    <!-- Floating Add Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btnThemThuChi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/bnvContainer"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="Add"
+        android:src="@drawable/ic_add_modern"
+        app:backgroundTint="@color/green_main"
+        app:elevation="8dp"
+        app:maxImageSize="24dp"
+        app:tint="@android:color/white" />
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bnvContainer"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:background="@android:color/white"
+        android:elevation="12dp"
+        app:itemIconSize="24dp"
+        app:itemIconTint="@color/bnv_tab_color"
+        app:itemPaddingBottom="12dp"
+        app:itemPaddingTop="12dp"
+        app:itemRippleColor="@color/green_main"
+        app:itemTextAppearanceActive="@style/BottomNavTextAppearance"
+        app:itemTextAppearanceInactive="@style/BottomNavTextAppearance"
+        app:itemTextColor="@color/bnv_tab_color"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bnv_menu" />
+
+</RelativeLayout>
